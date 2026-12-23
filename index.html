@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Speak at Your Pace – Kendi hızında İngilizce konuşma pratiği</title>
+  <meta name="description" content="12. sınıf Eşit Ağırlık öğrencileri için mikrofon ve kayıt içermeyen, kendi hızında İngilizce konuşma pratiği. 15 konu, A1'den B2'ye.">
+  <link rel="canonical" href="https://speak-at-your-pace.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Speak at Your Pace">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://speak-at-your-pace.github.io/">
+  <meta property="og:title" content="Speak at Your Pace">
+  <meta property="og:description" content="Kendi hızında İngilizce konuşma pratiği. Mikrofon yok, kayıt yok.">
+  <meta property="og:image" content="https://speak-at-your-pace.github.io/images/onizleme.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Speak at Your Pace: kendi hızında İngilizce konuşma pratiği">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="referrer" content="no-referrer">
+  <!-- Tarayıcı, bu sayfanın kendi sitesi dışında bir yere bağlanmasına veya form göndermesine izin vermez. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob: data:; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#1E3A5F">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="images/logo-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 32 32"><path d="M7 4h18a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H15l-7 6v-6H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#fff"/><path d="M9.500 12.500v2M14 10v7M18.500 8v11M23 11.500v4" fill="none" stroke="#1E3A5F" stroke-width="2.400" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z" fill="currentColor"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.7 4.7L19.5 7.4" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M5.5 9l6.5 6.5L18.5 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M5 11.5a7 7 0 0 1 12-4.4L19.5 9.5M19.5 4.5v5h-5M19 12.5a7 7 0 0 1-12 4.4L4.500 14.500M4.500 19.500v-5h5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="brand"><svg class="brand-logo" aria-hidden="true"><use href="#i-logo"/></svg><span class="brand-text"><span lang="en">Speak at Your Pace</span> <span class="brand-sub">12. Sınıf Eşit Ağırlık</span></span></p>
+      <div class="session" id="session-bar" hidden>
+        <span class="code-badge">Aktif Kod: <strong id="active-code"></strong></span>
+        <button type="button" class="btn btn-on-dark" id="change-code">Kod Değiştir</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="notice notice-error">Bu uygulamanın çalışması için tarayıcıda JavaScript açık olmalıdır.</p></noscript>
+    <p class="notice notice-error" id="storage-warning" hidden>Bu tarayıcı kayıt yapılmasına izin vermiyor. Pratik yapabilirsiniz, ancak kodunuz ve ilerlemeniz sayfa kapanınca silinir.</p>
+
+    <!-- 1) Giriş ekranı -->
+    <section id="screen-login" class="screen screen-login" aria-labelledby="login-title" hidden>
+      <div class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <svg class="hero-logo" aria-hidden="true"><use href="#i-logo"/></svg>
+            <h1 id="login-title" tabindex="-1" lang="en">Speak at Your Pace</h1>
+            <p class="hero-sub">Kendi hızında İngilizce konuşma pratiği</p>
+            <p class="lead">Mikrofon ve kayıt yok. Soruyu oku veya gömülü doğal seslendirmeyle dinle, cevabını sesli kur, örnek cevaplarla karşılaştır.</p>
+          </div>
+          <form id="login-form" class="card login-card" novalidate autocomplete="off">
+            <label for="code-input">Öğrenci kodun</label>
+            <input id="code-input" type="text" placeholder="S7" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-describedby="login-error login-privacy">
+            <p class="field-error" id="login-error" role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-large">Pratiğe Başla</button>
+            <p class="field-help" id="login-privacy">Gerçek adınızı yazmayınız. Ses kaydı yapılmaz; kodunuz ve ilerlemeniz yalnızca bu cihazda, yani sizin cihazınızda saklanır.</p>
+          </form>
+        </div>
+      </div>
+
+      <section class="about" aria-labelledby="about-title">
+        <h2 id="about-title">Site hakkında</h2>
+        <p>Bu site yalnızca eğitsel amaçla kurulmuştur. Ücretsizdir ve ticari amaç taşımaz.</p>
+        <p>Kişisel veri toplanmaz: ad, soyad, e-posta, telefon veya okul bilgisi istenmez. Mikrofon ve kamera kullanılmaz, ses kaydı yapılmaz. Verilen cevaplar ve işaretler hiçbir yere gönderilmez.</p>
+      </section>
+
+      <section class="preview" aria-labelledby="preview-title">
+        <h2 id="preview-title">15 konu, A1'den B2'ye</h2>
+        <p class="preview-text">Her konuda 35 soru, örnek cevaplar ve faydalı ifadeler var. İstediğin konudan başlayabilirsin.</p>
+        <div class="preview-levels" id="preview-levels"></div>
+      </section>
+    </section>
+
+    <!-- 2) Konu seçim ekranı -->
+    <section id="screen-topics" class="screen" aria-labelledby="topics-title" hidden>
+      <h1 id="topics-title" tabindex="-1">Konular</h1>
+
+      <div class="dashboard">
+        <section class="card overview" aria-labelledby="overview-title">
+          <h2 id="overview-title">Genel ilerleme</h2>
+          <dl class="stats" id="overview-stats"></dl>
+          <div class="overview-actions" id="overview-actions"></div>
+          <button type="button" class="btn-link" id="reset-progress">İlerlemeyi Sıfırla</button>
+        </section>
+        <section class="card engine" aria-labelledby="engine-title">
+          <h2 id="engine-title">Ses Motoru Durumu</h2>
+          <div id="engine-panel"></div>
+        </section>
+      </div>
+
+      <div class="filters" role="group" aria-label="Düzeye göre filtrele" id="level-filters"></div>
+      <div id="topic-list"></div>
+    </section>
+
+    <!-- 3) Soru ekranı -->
+    <section id="screen-question" class="screen screen-question" aria-labelledby="question-topic" hidden>
+      <div class="question-toolbar">
+        <button type="button" class="btn btn-quiet" data-action="go-topics"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>Konu Listesine Dön</button>
+        <button type="button" class="btn btn-quiet" id="review-toggle"></button>
+      </div>
+
+      <div class="question-head">
+        <h1 id="question-topic"></h1>
+        <p class="question-topic-tr" id="question-topic-tr"></p>
+        <div class="question-position">
+          <strong id="question-count"></strong>
+          <span id="question-tally"></span>
+        </div>
+        <div class="ticks" id="question-ticks" aria-hidden="true"></div>
+      </div>
+
+      <article class="card question-card">
+        <p class="mode-note" id="mode-note" hidden></p>
+        <h2 id="question-text" class="question-text" lang="en" tabindex="-1"></h2>
+        <div id="question-player"></div>
+
+        <button type="button" class="btn btn-quiet btn-disclosure" id="hint-toggle" aria-expanded="false" aria-controls="hint-panel"></button>
+        <p class="hint" id="hint-panel" hidden></p>
+
+        <section class="step" aria-labelledby="step-answers">
+          <h3 id="step-answers">1. Cevabını sesli kur, sonra karşılaştır</h3>
+          <button type="button" class="btn btn-secondary btn-disclosure" id="answers-toggle" aria-expanded="false" aria-controls="answers-panel"></button>
+          <div id="answers-panel" hidden></div>
+        </section>
+
+        <section class="step" aria-labelledby="step-mark">
+          <h3 id="step-mark">2. Kendini değerlendir</h3>
+          <div class="marks" role="group" aria-labelledby="step-mark">
+            <button type="button" class="btn mark mark-correct" data-mark="correct" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Doğru İşaretledim</button>
+            <button type="button" class="btn mark mark-wrong" data-mark="wrong" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg>Yanlış İşaretledim</button>
+          </div>
+          <p class="mark-feedback" id="mark-feedback" role="status"></p>
+        </section>
+      </article>
+
+      <nav class="question-nav" aria-label="Sorular arası gezinme">
+        <button type="button" class="btn btn-secondary" id="prev-question"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>Önceki Soru</button>
+        <button type="button" class="btn btn-primary" id="next-question"></button>
+      </nav>
+      <p class="shortcut-help">Klavye: <kbd>Boşluk</kbd> örnek cevapları açar ve kapatır, <kbd>←</kbd> <kbd>→</kbd> sorular arasında geçer.</p>
+    </section>
+
+    <!-- 4) Konu sonu özet ekranı -->
+    <section id="screen-summary" class="screen screen-summary" aria-labelledby="summary-title" hidden>
+      <div id="summary-content"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>Bu site yalnızca eğitsel amaçla kurulmuştur. Kişisel veri toplanmaz; reklam, çerez ve izleme kodu yoktur.</p>
+      <details>
+        <summary>Gizlilik, ses ve lisans bilgisi</summary>
+        <p>Ses modeli ilk kullanımda bu siteden bir kez indirilir. Seslendirme bu cihazda yapılır; sorular, cevaplar ve öğrenci kodu hiçbir yere gönderilmez.</p>
+        <p>Her internet sitesinde olduğu gibi, sayfayı sunan GitHub bağlantı kurulurken IP adresini görür. Öğrenci kodu GitHub'a gönderilmez.</p>
+        <ul>
+          <li>Ses: <a href="https://huggingface.co/diffusionstudio/piper-voices" rel="noopener noreferrer" target="_blank" lang="en">Piper</a> <span translate="no">en_US-hfc_female-medium</span>. <a href="https://ast-astrec.nict.go.jp/en/release/hi-fi-captain/" rel="noopener noreferrer" target="_blank" lang="en">Hi-Fi-CAPTAIN</a> veri kümesiyle eğitilmiştir, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr" rel="noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a>. Ticari amaçla kullanılamaz.</li>
+          <li>Telaffuz verisi: <a href="https://github.com/espeak-ng/espeak-ng" rel="noopener noreferrer" target="_blank" lang="en">eSpeak NG</a>, GPL-3.0. Derleme: <a href="https://github.com/diffusionstudio/piper-wasm" rel="noopener noreferrer" target="_blank" lang="en">piper-wasm</a>.</li>
+          <li>Motor: <a href="https://github.com/therealtimex/piper-tts-web" rel="noopener noreferrer" target="_blank" lang="en">piper-tts-web</a> (küçük değişikliklerle) ve <a href="https://github.com/microsoft/onnxruntime" rel="noopener noreferrer" target="_blank" lang="en">ONNX Runtime Web</a>, MIT.</li>
+        </ul>
+      </details>
+    </div>
+  </footer>
+
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-secondary" id="confirm-cancel">Vazgeç</button>
+      <button type="button" class="btn btn-primary" id="confirm-accept"></button>
+    </div>
+  </dialog>
+
+  <script src="tts-service.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
